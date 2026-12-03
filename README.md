@@ -67,3 +67,25 @@ This dashboard answers these questions in one interactive view.
 - **Slicers:** interactive filtering
 - **Excel Formulas:** Revenue, COGS, Gross Profit, Gross Margin % and date fields
 - **Dashboard Design:** KPI cards, combo of line, bar, pie, donut and map charts
+
+**Dataset:**
+
+The `Data` sheet holds one row per order with these fields: Order ID, Order Date, Region, Country, Sales Channel, Customer Type, Product Category, Product, Units Sold, Unit Price, Discount %, Unit Cost. Revenue, COGS, Gross Profit and Gross Margin % are calculated columns:
+
+1. Revenue = Units Sold × Unit Price × (1 − Discount %)
+2. COGS = Units Sold × Unit Cost
+3. Gross Profit = Revenue − COGS
+4. Gross Margin % = Gross Profit ÷ Revenue
+
+*This is a practice dataset and the company is fictional.*
+
+**Workbook Structure:**
+
+| Sheet | Purpose |
+|--------|--------|
+| Dashboard | Final executive dashboard with charts and slicers |
+| Pivot_Table | All 10 pivot tables that feed the dashboard |
+| Data | Cleaned order-level source data |
+
+**Author:**
+Pranshu Negi
